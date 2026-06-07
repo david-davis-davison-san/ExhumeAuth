@@ -1,8 +1,9 @@
 <div align="center">
 
-# ⚰️ ExhumeAuth
+# ⚰️ ExhumeAuth -- 
 
 ### Authentication, raised from the dead.
+### OR WAIT. We'll show you that you ***CAN*** get an Is from an ***Auth***
 
 *A small, dependency-light auth library for Node.js. The spiritual successor to HavenAuth — same ideas, fewer ghosts.*
 
