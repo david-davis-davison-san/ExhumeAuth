@@ -1,0 +1,34 @@
+{
+  "name": "exhumeauth",
+  "version": "3.4.0",
+  "description": "A secure, graveyard-tempered Node.js authentication library. JWT signing, sessions, middleware, and MFA hooks — successor to HavenAuth.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/seance.test.js"
+  },
+  "keywords": [
+    "auth",
+    "jwt",
+    "sessions",
+    "middleware",
+    "havenauth",
+    "migration",
+    "mfa",
+    "security"
+  ],
+  "author": "David Davis Davidson <david@daviddavisdavidson.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/daviddavisdavidson/exhumeauth.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "lib/"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}
